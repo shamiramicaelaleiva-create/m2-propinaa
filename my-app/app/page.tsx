@@ -1,3 +1,9 @@
-export default function About() {
-  return <h1>Sobre mí</h1>;
+import PokemonSearch from "./PokemonSearch";
+
+export default function Page() {
+  return (
+    <main>
+      <PokemonSearch />
+    </main>
+  );
 }
