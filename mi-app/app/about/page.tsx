@@ -1,3 +1,7 @@
-export default function About() {
-  return <h1>Hola Next</h1>;
+export default function Page() {
+  return (
+    <div>
+      <h1>Hola next</h1>
+    </div>
+  );
 }
